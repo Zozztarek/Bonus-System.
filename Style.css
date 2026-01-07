@@ -1,0 +1,31 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+
+th, td {
+  padding: 8px 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #eee;
+}
+
+button {
+  padding: 4px 8px;
+  margin: 2px;
+  cursor: pointer;
+}
+
+
+tr:hover {
+  opacity: 0.9;
+}
